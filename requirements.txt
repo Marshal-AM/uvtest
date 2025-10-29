@@ -1,0 +1,7 @@
+torch
+accelerate 
+peft 
+transformers 
+huggingface_hub 
+librosa 
+python-dotenv
